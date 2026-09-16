@@ -4,6 +4,8 @@
 
 `config_utilities` is a minimal but powerful C++ library, providing tools for automated modular software configuration. Parse, verify, modify, and print C++ config structs to build modular object-oriented software systems at run-time.
 
+> **HFLEX-EQA:** the `hflex_eqa` branch is the ROS 2 Jazzy-compatible revision pinned by the HFLEX-EQA workspace manifests. No project-specific setup is required; build the `config_utilities`, `config_utilities_msgs`, and `config_utilities_ros` packages with the rest of the colcon workspace.
+
 ## Table of contents
 
 - [Credits](#credits)
